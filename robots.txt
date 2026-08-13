@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sathishvenkataraman.github.io/handbook-ogil32/sitemap.xml
